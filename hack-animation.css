@@ -1,0 +1,229 @@
+
+/* =========================================
+   CYBERSECURITY BREACH ANIMATION
+========================================= */
+
+.hack-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #020812;
+    color: #00E5FF;
+    font-family: Consolas, monospace;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.hack-screen.hack-active {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.hack-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(0, 229, 255, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 229, 255, 0.07) 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.6;
+}
+
+.hack-scanline {
+    position: absolute;
+    top: -20%;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #00E5FF;
+    box-shadow: 0 0 15px #00E5FF, 0 0 35px #00E5FF;
+    animation: hackScan 3s linear infinite;
+}
+
+@keyframes hackScan {
+    from {
+        top: -5%;
+    }
+
+    to {
+        top: 105%;
+    }
+}
+
+.hack-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 22px 35px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-bottom: 1px solid rgba(0, 229, 255, 0.35);
+    background: rgba(0, 20, 35, 0.85);
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+#hackStatus {
+    color: #FF4D9D;
+    animation: hackBlink 0.8s infinite alternate;
+}
+
+@keyframes hackBlink {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.hack-content {
+    position: relative;
+    z-index: 2;
+    width: min(700px, calc(100% - 40px));
+    padding: 35px;
+    box-sizing: border-box;
+    border: 1px solid rgba(0, 229, 255, 0.5);
+    background: rgba(2, 15, 28, 0.94);
+    box-shadow: 0 0 35px rgba(0, 229, 255, 0.15);
+    text-align: center;
+    animation: hackAppear 0.7s ease both;
+}
+
+@keyframes hackAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.94);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.hack-warning {
+    color: #FF4D9D;
+    font-size: 14px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+    animation: hackBlink 0.6s infinite alternate;
+}
+
+.hack-content h1 {
+    color: #00E5FF;
+    font-size: clamp(27px, 5vw, 48px);
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.7);
+    margin: 10px 0 18px;
+}
+
+.hack-content > p {
+    color: #A5F3FC;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.hack-progress {
+    width: 100%;
+    height: 8px;
+    background: rgba(0, 229, 255, 0.12);
+    border: 1px solid rgba(0, 229, 255, 0.4);
+    overflow: hidden;
+}
+
+#hackProgressBar {
+    width: 0%;
+    height: 100%;
+    background: #00E5FF;
+    box-shadow: 0 0 15px #00E5FF;
+    transition: width 0.08s linear;
+}
+
+.hack-percentage {
+    text-align: right;
+    font-size: 13px;
+    margin-top: 10px;
+    color: #00E5FF;
+}
+
+.hack-logs {
+    margin-top: 30px;
+    padding: 15px;
+    min-height: 105px;
+    background: rgba(0, 229, 255, 0.04);
+    border-left: 2px solid #00E5FF;
+    text-align: left;
+    overflow: hidden;
+}
+
+.hack-logs p {
+    color: #A5F3FC;
+    font-size: 12px;
+    margin: 8px 0;
+    animation: hackLogAppear 0.3s ease both;
+}
+
+@keyframes hackLogAppear {
+    from {
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.hack-footer {
+    margin-top: 25px;
+    color: rgba(0, 229, 255, 0.55);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+
+    .hack-header {
+        padding: 17px 15px;
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .hack-content {
+        padding: 25px 17px;
+    }
+
+    .hack-content h1 {
+        letter-spacing: 2px;
+    }
+
+    .hack-content > p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .hack-logs p {
+        font-size: 10px;
+    }
+
+    .hack-footer {
+        font-size: 8px;
+    }
+}

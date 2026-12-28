@@ -1,0 +1,359 @@
+
+
+/* ABOUT SECTION */
+
+.terminal-output {
+    width: min(600px, calc(100vw - 32px));
+    margin: 25px auto 30px;
+}
+
+.terminal-output-entry {
+    font-family: Consolas, monospace;
+    font-size: 17px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* COMMAND */
+
+.about-command {
+    color: #E879F9;
+    margin-bottom: 18px;
+    font-style: bold;
+    font-size: 20px;
+    font-weight: 400px;
+    font-family: Arial, sans-serif;
+
+}
+.about-symbol{
+     font-size: 24px;
+     font-weight: 800;
+    font-family: Arial, sans-serif;
+
+    color: #E879F9;
+}
+/* NAME */
+
+.about-name {
+    color: #A855F7;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* ROLE */
+
+.about-role {
+    color: #EC4899;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+/* INFORMATION */
+
+.about-info {
+    display: flex;
+    margin-bottom: 8px;
+}
+
+.about-label {
+    color: #00E5FF;
+    white-space: pre;
+}
+
+.about-description {
+    color: #E2E8F0;
+}
+
+/* TABLET AND MOBILE WILL BE ADJUSTED LATER */
+
+
+
+/*Projects */
+
+/* =========================================
+   PROJECTS SECTION
+========================================= */
+
+/* PROJECT COMMAND */
+
+.project-command {
+    margin-bottom: 18px;
+}
+
+.project-symbol {
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 900;
+    color: #E879F9;
+}
+
+.project-text {
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    color: #E879F9;
+}
+
+/* PROJECT NAME */
+
+.project-name {
+    color: #A855F7;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* PROJECT SUBTITLE */
+
+.project-subtitle {
+    color: #EC4899;
+    font-size: 19px;
+    margin-bottom: 16px;
+}
+
+/* PROJECT DESCRIPTION */
+
+.project-description-block {
+    color: #CBD5E1;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* PROJECT INFORMATION */
+
+.project-info {
+    display: flex;
+    margin-bottom: 8px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.project-label {
+    color: #67E8F9;
+    white-space: pre;
+}
+
+.project-description {
+    color: #CBD5E1;
+}
+
+.project-link {
+    color: #F472B6;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.project-link:hover {
+    color: #E879F9;
+    text-decoration: underline;
+}
+
+/* SKILLS SECTION */
+
+.skill-command {
+    color: #E879F9;
+    margin-bottom: 18px;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.skill-symbol {
+    color: #E879F9;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.skill-text {
+    color: #E879F9;
+    font-size: 19px;
+}
+
+.skill-info {
+    display: flex;
+    margin-bottom: 8px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.skill-label {
+    color: #00E5FF;
+    white-space: pre;
+}
+
+.skill-description {
+    color: #E2E8F0;
+}
+
+/*Experience section*/
+/* EXPERIENCE SECTION */
+
+.experience-command {
+    color: #E879F9;
+    margin-bottom: 18px;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.experience-symbol {
+    color: #E879F9;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.experience-text {
+    color: #E879F9;
+    font-size: 19px;
+}
+
+.experience-name {
+    color: #A855F7;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.experience-role {
+    color: #EC4899;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.experience-info {
+    display: flex;
+    margin-bottom: 12px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.experience-label {
+    color: #00E5FF;
+    white-space: pre;
+}
+
+.experience-description {
+    color: #E2E8F0;
+}
+
+.experience-focus {
+    color: #E2E8F0;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.experience-detail {
+    color:  #E2E8F0;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 5px;
+}
+
+.second-experience {
+    margin-top: 25px;
+}
+
+
+/* INVALID TERMINAL COMMAND */
+
+.invalid-command {
+    color:#E879F9;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.command-error {
+    color: #FF5C8A;
+    font-family: Consolas, monospace;
+    font-size: 17px;
+    margin-left: 18px;
+    line-height: 1.6;
+    text-shadow: 0 0 5px rgba(255, 92, 138, 0.25);
+}
+
+.invalid-command-symbol {
+    font-size: 22px;
+    color:  #E879F9;
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+}
+
+.invalid-command {
+    font-size: 19px;
+    color:  #E879F9;
+    font-family: Arial, sans-serif;
+    font-weight: 500;
+}
+
+/*help commands*/
+
+/* HELP COMMAND OUTPUT */
+
+
+
+.help-heading {
+    color: #FF5C8A;
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.help-list {
+    color: #E2E8F0;
+    font-family: Consolas, monospace;
+    font-size: 17px;
+    line-height: 1.9;
+    padding-left: 12px;
+}
+
+.help-symbol {
+    color: #E879F9;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-weight: 900;
+}
+
+.help-command-text {
+    color: #E879F9;
+    font-size: 19px;
+    font-family: Arial, sans-serif;
+    font-weight: 500;
+}
+
+/* DATE COMMAND OUTPUT */
+
+.date-command {
+    margin-bottom: 18px;
+}
+
+.date-symbol {
+    color: #E879F9;
+    font-size: 24px;
+    font-weight: 900;
+    font-family: Arial, sans-serif;
+}
+
+.date-command-text {
+    color: #E879F9;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    font-weight: 500;
+}
+
+.date-info {
+    display: flex;
+    margin-bottom: 8px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.date-label {
+    color: #00E5FF;
+    white-space: pre;
+}
+
+.date-value {
+    color: #E2E8F0;
+}

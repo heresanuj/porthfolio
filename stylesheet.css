@@ -1,0 +1,1583 @@
+
+
+/* =========================================
+   YOUR ORIGINAL BACKGROUND
+========================================= */
+
+.mainbody {
+    background-color: #091c2b;
+    margin: 0;
+}
+
+.profile-section {
+    width:fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+}
+
+.profile-container {
+    position: relative;
+    margin-left: 0;
+    margin-top: 10%;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+    padding: 5px;
+
+    background: conic-gradient(
+        from 150deg,
+        
+    );
+
+    box-shadow:
+        0 0 30px #00E5FF,
+        0 0 35px rgba(0,299,255,0.6),
+        0 0 40px rgba(236,132,252,0.4),
+        0 0 40px rgba(195,132,252,0.4);
+
+    transition: 0.5s ease;
+}
+
+.profile-container:hover {
+   
+    transform: scale(1.04);
+
+    box-shadow:
+        0 0 50px #A855F7,
+        0 0 50px rgba(168, 85, 247, 0.8),
+        0 0 20px rgba(168, 85, 247, 0.5),
+        0 0 50px #EC4899;
+
+       
+}
+
+.profileimg {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profileimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+  
+}
+
+
+/* =========================================
+   YOUR ORIGINAL INTRO SELECTOR
+========================================= */
+
+intro {
+    margin-left: 10%;
+    margin-top: 20%;
+}
+
+
+
+/* =========================================
+   CUSTOM PARTICLE NAME
+========================================= */
+
+.myname {
+    display: inline-block;
+    vertical-align: baseline;
+
+    width: 700px;
+
+    height: 100px;
+
+    /* margin-left: 25%; */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 3.5em;
+    margin-bottom: 0.67em;
+}
+
+ 
+
+/* =========================================
+   YOUR ORIGINAL ROLES CSS
+   UNCHANGED
+========================================= */
+
+
+.roles {
+    position: relative;
+
+    width: 100%;
+    text-align: center;
+
+    margin-left: 0;
+
+    font-family: Consolas, monospace;
+    font-size: 25px;
+    color: #00E5FF;
+    height: 40px;
+}
+
+.roles span {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    white-space: nowrap;
+
+    opacity: 0;
+    animation: roleBlink 9s infinite;
+}
+
+.roles span:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.roles span:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.roles span:nth-child(3) {
+    animation-delay: 6s;
+    margin-right:10px;
+}
+
+@keyframes roleBlink {
+    0% {
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    25% {
+        opacity: 1;
+    }
+
+    33.33% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+
+
+
+
+/* SOCIAL MEDIA BUTTONS */
+
+.social-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 0;
+  
+}
+
+.social-btn {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: rgba(0, 229, 255, 0.08);
+
+    border: 2px solid #00E5FF;
+      
+    box-shadow:
+       
+        0 0 25px #00E5FF,
+        inset 0 0 30px rgba(0, 229, 255, 0.12);
+
+    transition: all 0.3s ease;
+}
+
+.social-btn img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    background-color:transparent;
+}
+
+.social-btn:hover {
+    transform: translateY(-8px) scale(1.12);
+
+    background: rgba(168, 85, 247, 0.15);
+
+    border-color: #A855F7;
+
+    box-shadow:
+   
+        0 0 35px #b66afd,
+        0 0 50px #A855F7;
+        
+}
+/* changes*/
+.loader-screen {
+    position: fixed;
+    inset: 0;
+    background-color: #091c2b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.loader-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #00E5FF;
+    font-family: Consolas, monospace;
+    font-size: 30px;
+}
+
+.loader-circle {
+    width: 18px;
+    height: 18px;
+    border: 3px solid #164451;
+    border-top: 3px solid #00E5FF;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.hide-loader {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/*profile img flipping*/
+/* =========================================
+   COIN-LIKE PROFILE IMAGE FLIP
+========================================= */
+
+.profileimg {
+    perspective: 1000px;
+}
+
+.profile-flipper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+
+    transform-style: preserve-3d;
+    transition: transform 1s ease;
+}
+
+/* Both sides of the coin */
+
+.profile-front,
+.profile-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    border-radius: 50%;
+    overflow: hidden;
+
+    backface-visibility: hidden;
+}
+
+/* Back side starts facing backwards */
+
+.profile-back {
+    transform: rotateY(180deg);
+}
+
+/* Rotate the coin */
+
+
+
+/* =========================================
+   PROFILE IMAGE - 180 DEGREE HOVER FLIP
+========================================= */
+
+@media (hover: hover) and (pointer: fine) {
+    .profileimg:hover .profile-flipper {
+        transform: rotateY(180deg);
+    }
+}
+
+/* MOBILE TOUCH FLIP */
+@media (hover: none), (pointer: coarse) {
+    .profileimg.is-flipped .profile-flipper {
+        transform: rotateY(180deg);
+    }
+}
+
+/* =========================================
+   PROFILE IMAGE - TOUCH FLIP
+========================================= */
+
+
+
+.portfolio-navigation {
+    position: fixed;
+    left: 5%;
+    top: 48%;
+    transform: translateY(-50%);
+    z-index: 9000;
+
+    width: 400px;
+    height: 420px;
+    pointer-events: none;
+}
+
+
+/* OPEN STATE */
+
+.portfolio-navigation.nav-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+
+    transition:
+        opacity 0.45s ease,
+        visibility 0s;
+}
+
+
+
+/* TERMINAL WINDOW */
+
+.nav-window {
+    width: 100%;
+    height: 100%;
+
+    background: #091c2b;
+    border: 1px solid #00E5FF;
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 20px rgba(0, 229, 255, 0.25),
+        0 0 30px rgba(168, 85, 247, 0.2);
+
+    overflow: hidden;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: scale(0.05);
+
+    transition:
+        transform 0.55s ease,
+        opacity 0.45s ease,
+        visibility 0s linear 0.55s;
+}
+
+/* SHOW TERMINAL WHEN OPEN */
+
+.portfolio-navigation.nav-open .nav-window {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: scale(1);
+
+    transition:
+        transform 0.55s ease,
+        opacity 0.45s ease,
+        visibility 0s;
+}
+
+/* HEADER */
+
+.nav-header {
+    height: 50px;
+    padding: 0 14px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: #102E40;
+    color: #00E5FF;
+
+    font-family: Consolas, monospace;
+    font-size: 15px;
+}
+
+.nav-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.nav-dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.nav-dots span:nth-child(1) {
+    background: #ff5f56;
+}
+
+.nav-dots span:nth-child(2) {
+    background: #ffbd2e;
+}
+
+.nav-dots span:nth-child(3) {
+    background: #27c93f;
+}
+
+.nav-title {
+    letter-spacing: 1px;
+}
+
+#navClose {
+    margin-left: auto;
+
+    background: none;
+    border: none;
+
+    color: #00E5FF;
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+/* NAVIGATION BUTTONS */
+
+.nav-content {
+    height: calc(100% - 55px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 16px;
+    padding: 20px;
+}
+
+.nav-link {
+    width: 75%;
+    padding: 12px;
+
+    background: rgba(0, 229, 255, 0.06);
+
+    border: 1px solid #00E5FF;
+    border-radius: 5px;
+
+    color: #00E5FF;
+
+    font-family: Consolas, monospace;
+    font-size: 18px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    opacity: 0;
+    transform: translateY(45px);
+
+}
+
+/* BUTTON ENTRANCE ANIMATION */
+
+.portfolio-navigation.nav-open .nav-link {
+    animation: navRise 0.65s ease forwards;
+}
+
+.portfolio-navigation.nav-open .nav-link:nth-child(1) {
+    animation-delay: 0.15s;
+}
+
+.portfolio-navigation.nav-open .nav-link:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.portfolio-navigation.nav-open .nav-link:nth-child(3) {
+    animation-delay: 0.45s;
+}
+
+.portfolio-navigation.nav-open .nav-link:nth-child(4) {
+    animation-delay: 0.6s;
+}
+
+.portfolio-navigation.nav-open .nav-link:nth-child(5) {
+    animation-delay: 0.75s;
+}
+
+@keyframes navRise {
+
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* MINIMIZED MENU BUTTON */
+
+
+.nav-toggle {
+    display: flex;
+
+    position: fixed;
+    top: 25px;
+    left: 25px;
+
+    width: 55px;
+    height: 55px;
+    z-index: 10000;
+    background: #102E40;
+    border: 1px solid #00E5FF;
+    border-radius: 10px;
+     overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
+
+    cursor: pointer;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+
+
+
+
+/* Hide navigation button during initialization */
+.nav-toggle {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+/* Reveal after initialization */
+.nav-toggle.nav-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+.nav-toggle span {
+    width: 28px;
+    height: 2px;
+    background: #00E5FF;
+}
+
+.nav-toggle span {
+    width: 28px;
+    height: 2px;
+    background: #00E5FF;
+}
+
+/* MINIMIZED STATE */
+
+.portfolio-navigation.nav-minimized {
+    top: 20px;
+    left: 20px;
+
+    width: 65px;
+    height: 65px;
+
+    transform: none;
+}
+
+.portfolio-navigation.nav-minimized .nav-window {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    opacity: 0;
+    transform: scale(0.05);
+
+    pointer-events: none;
+}
+
+.portfolio-navigation.nav-minimized .nav-toggle {
+    display: flex;
+}
+
+/* CLOSED STATE */
+
+.portfolio-navigation.nav-closed {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* RESPONSIVE */
+
+
+@media (min-width: 601px) and (max-width: 1100px) {
+
+    .portfolio-navigation {
+        left: 3%;
+        width: 450px;
+        height: 500px;
+    }
+
+}
+
+
+ @media (max-width: 600px) {
+
+    /* NAVIGATION TOGGLE */
+    .nav-toggle {
+        top: 14px;
+        left: 14px;
+        width: 40px;
+        height: 35px;
+    }
+
+    .nav-toggle span {
+        width: 20px;
+    }
+
+    /* MOBILE NAVIGATION WINDOW */
+    .portfolio-navigation {
+        width: 90%;
+        left: 5%;
+        height: min(420px, 75dvh);
+        box-sizing: border-box;
+    }
+
+    .nav-window {
+        width: 80%;
+        height: 80%;
+        box-sizing: border-box;
+    }
+
+    /* HEADER */
+    .nav-header {
+        height: 40px;
+        padding: 0 10px;
+        gap: 8px;
+        font-size: 12px;
+        box-sizing: border-box;
+    }
+
+    .nav-dots {
+        gap: 4px;
+    }
+
+    .nav-dots span {
+        width: 7px;
+        height: 7px;
+    }
+
+    #navClose {
+        font-size: 22px;
+    }
+
+    /* NAVIGATION CONTENT */
+    .nav-content {
+        height: calc(100% - 40px);
+        padding: 14px 12px;
+        gap: 12px;
+        box-sizing: border-box;
+    }
+
+    .nav-link {
+        width: 85%;
+        padding: 10px;
+        font-size: 14px;
+        letter-spacing: 1px;
+        box-sizing: border-box;
+    }
+
+} 
+
+
+
+
+
+
+
+
+
+/*new window profile animation*/
+
+/* =========================================
+   PROFILE TERMINAL WINDOW
+========================================= */
+
+.profile-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 10vh auto 40px;
+}
+
+/* OUTER TERMINAL */
+
+.profile-terminal {
+    position: relative;
+    width: min(600px, calc(100vw - 32px));
+    box-sizing: border-box;
+    min-height: 200px;
+    background: #091c2b;
+    border: 1px solid #00E5FF;
+    align-self: center;
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow:
+        0 0 20px rgba(0, 229, 255, 0.25),
+        0 0 30px rgba(168, 85, 247, 0.2);
+
+    transform: scale(0.98);
+    transform-origin: center;
+    opacity: 0;
+}
+
+/* CYAN LINE */
+
+.profile-terminal::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+
+    width: 100%;
+    height: 2px;
+
+    background: #00E5FF;
+    box-shadow: 0 0 15px #00E5FF;
+
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: center;
+}
+
+/* TERMINAL HEADER */
+
+.profile-terminal-header {
+    height: 50px;
+    padding: 0 14px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: #102E40;
+    color: #00E5FF;
+
+    font-family: Consolas, monospace;
+    font-size: 15px;
+
+    opacity: 0;
+}
+
+/* THREE COLOURED DOTS */
+
+.profile-terminal-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.profile-terminal-dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.profile-terminal-dots span:nth-child(1) {
+    background: #ff5f56;
+}
+
+.profile-terminal-dots span:nth-child(2) {
+    background: #ffbd2e;
+}
+
+.profile-terminal-dots span:nth-child(3) {
+    background: #27c93f;
+}
+
+.profile-terminal-title {
+    letter-spacing: 1px;
+}
+
+/* CONTENT INSIDE TERMINAL */
+
+.profile-terminal-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* gap: 70px;
+
+    padding: 65px 20px 40px; */
+    gap: 40px;
+    padding: 35px 20px 25px;
+
+    opacity: 0;
+}
+
+/* KEEP EXISTING PROFILE SIZE, BUT MAKE IT RESPONSIVE */
+
+.profile-container {
+    margin-top: 0;
+    width: min(300px, calc(100vw - 100px));
+    height: 300px;
+    aspect-ratio: 1 / 1;
+}
+
+/* =========================================
+   TERMINAL BOOT-UP ANIMATION
+========================================= */
+
+/* STEP 1: LINE EXPANDS */
+
+.profile-terminal.boot-start::before {
+    animation: profileLine 0.5s ease forwards;
+}
+
+/* STEP 2: WINDOW OPENS */
+
+
+.profile-terminal.boot-start {
+    animation:
+        profileFrame 1s ease 0.5s forwards,
+        terminalFlicker 10.5s infinite 5.5s;
+}
+
+
+
+
+
+
+
+/* STEP 3: HEADER AND DOTS APPEAR */
+
+.profile-terminal.boot-start .profile-terminal-header {
+    animation: profileReveal 0.5s ease 1.5s forwards;
+}
+
+/* STEP 4: PROFILE AND SOCIAL BUTTONS APPEAR */
+
+.profile-terminal.boot-start .profile-terminal-content {
+    animation: profileReveal 0.7s ease 2s forwards;
+}
+
+/* FINAL CYAN GLOW */
+
+@keyframes profileLine {
+    from {
+        transform: translateX(-50%) scaleX(0);
+    }
+
+    to {
+        transform: translateX(-50%) scaleX(1);
+    }
+}
+
+
+@keyframes profileFrame {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+
+    20% {
+        opacity: 0.3;
+    }
+
+    35% {
+        opacity: 0.1;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+
+    65% {
+        opacity: 0.3;
+    }
+
+    80% {
+        opacity: 0.3;
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+
+        box-shadow:
+            0 0 25px rgba(0, 229, 255, 0.35),
+            0 0 45px rgba(0, 229, 255, 0.2);
+    }
+
+}
+
+
+@keyframes terminalFlicker {
+
+    0%, 100% {
+        opacity: 1;
+        filter: brightness(1);
+    }
+
+    10% {
+        opacity: 0.7;
+    }
+
+    12% {
+        opacity: 1;
+    }
+
+    25% {
+        opacity: 0.4;
+        filter: brightness(1.5);
+    }
+
+    27% {
+        opacity: 1;
+    }
+
+    45% {
+        opacity: 0.8;
+    }
+
+    47% {
+        opacity: 0.3;
+        filter: brightness(1.8);
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    72% {
+        opacity: 0.6;
+    }
+
+    74% {
+        opacity: 1;
+    }
+
+    88% {
+        opacity: 0.85;
+    }
+
+}
+
+
+
+
+
+
+
+
+@keyframes profileReveal {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .profile-terminal-content {
+        gap: 45px;
+        padding: 25px 12px 30px;
+    }
+
+    .social-buttons {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .social-btn {
+        width: 50px;
+        height: 50px;
+    }
+
+}
+/*command line input*/
+
+
+
+
+/* =========================================
+   FIXED BOTTOM COMMAND STRIP
+========================================= */
+
+.command-strip {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 42px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 0 20px;
+
+    background-color: #091c2b;
+    z-index: 9998;
+}
+
+.command-prefix {
+    color: #00E5FF;
+    font-size: 25px;
+    font-weight: 1000;
+    -webkit-text-stroke: 1px #00E5FF;
+}
+
+/* INPUT WRAPPER */
+
+.command-input-wrapper {
+    position: relative;
+    flex: 1;
+    height: 100%;
+}
+
+/* ACTUAL INPUT */
+
+.command-input {
+    width: 100%;
+    height: 100%;
+
+    box-sizing: border-box;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: #FFFFFF;
+    font-family: Consolas, monospace;
+    font-size: 20px;
+    font-weight: 600;
+    caret-color: transparent;
+}
+
+/* CUSTOM CYAN CURSOR */
+
+.custom-cursor {
+    position: absolute;
+
+    left: 0;
+    top: 50%;
+
+    width: 12px;
+    height: 20px;
+
+    background-color: #00E5FF;
+    
+    box-shadow:
+    0 0 3px #00E5FF,
+    0 0 2px #00E5FF,
+    0 0 3px #A855F7;
+
+    transform: translateY(-50%);
+
+    pointer-events: none;
+
+    animation: cursorBlink 1s steps(1, end) infinite;
+}
+
+@keyframes cursorBlink {
+
+    50% {
+        visibility: hidden;
+    }
+
+}
+
+/* new 3d screen rotation*/
+
+/* =========================================
+   PROFILE TERMINAL - 3D CONTINUOUS ROTATION
+   Existing flickering animation remains intact
+========================================= */
+/*
+.profile-rotation-wrapper {
+
+
+
+
+    width: min(600px, calc(100vw - 32px));
+
+    transform: perspective(1200px) rotateY(0deg);
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease;
+    will-change: transform;
+}
+
+
+.profile-rotation-wrapper.is-rotating {
+
+    animation: profileScreenRotate 4s linear infinite;
+
+}
+
+
+
+@keyframes profileScreenRotate {
+
+    from {
+        transform: perspective(1200px) rotateY(0deg);
+    }
+
+    to {
+        transform: perspective(1200px) rotateY(-360deg);
+    }
+
+}*/
+
+
+.profile-rotation-wrapper {
+    width: min(600px, calc(100vw - 32px));
+    transform: perspective(1200px) rotateY(0deg);
+    transform-style: preserve-3d;
+    transition: transform 0.8s ease;
+    will-change: transform;
+}
+
+.profile-rotation-wrapper.is-rotating {
+    animation: profileScreenRotate 4s linear infinite;
+}
+
+@keyframes profileScreenRotate {
+    from {
+        transform: perspective(1200px) rotateY(0deg);
+    }
+
+    to {
+        transform: perspective(1200px) rotateY(-360deg);
+    }
+}
+
+
+
+.command-hint {
+    margin-top: 18px;
+    text-align: center;
+    font-family: Consolas, monospace;
+    font-size: 17px;
+    color: #00E5FF;
+    line-height: 2;
+}
+
+.command-key {
+   
+    padding: 1px 6px ;
+    margin: 0 3px;
+    border: 1px solid #A855F7;
+    border-radius: 4px;
+    color: #ffffff;
+    background: rgba(168, 85, 247, 0.12);
+    font-family: Consolas, monospace;
+    font-style: bold;
+    height:24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 3px 10px;
+    min-width: 35px;
+    height: 22px;
+
+    box-sizing: border-box;
+    
+}
+
+
+
+
+
+
+/*responsive code*/
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (min-width: 601px) and (max-width: 1100px) {
+
+    .myname {
+        width: min(700px, 90vw);
+        height:100px;
+    }
+
+    .roles {
+        font-size: clamp(16px, 2.4vw, 22px);
+    }
+   
+   .profile-terminal{
+    height:550px;
+    width:450px;
+   }
+
+
+
+    .profile-terminal-content {
+        gap: 60px;
+        padding: 50px 18px 35px;
+    }
+
+    .profile-container {
+        width: min(250px, calc(100vw - 100px));
+        max-height: 250px;
+        
+    }
+
+    .social-buttons {
+        gap: 28px;
+      
+    }
+
+
+
+    .profile-rotation-wrapper {
+    width: 450px;
+}
+
+.profile-terminal {
+    width: 450px;
+    height: 550px;
+}
+
+
+
+
+
+
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    /* NAME */
+
+    .myname {
+        width: min(300px,90vw);
+        height:60px;
+        margin-top: 3em;
+        margin-bottom: 0.4em;
+
+    }
+
+    /* ROLES */
+
+   
+    .roles {
+    font-size: clamp(10px, 3.5vw, 17px);
+    height: 32px;
+    padding: 0 8px;
+    font-size: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+    .roles span {
+        max-width: calc(100vw - 24px);
+        white-space: normal;
+        text-align: center;
+    }
+
+    /* PROFILE TERMINAL */
+
+    .profile-section {
+        margin: 6vh auto 30px;
+    }
+    .profile-terminal-dots span{
+        width:7px;
+        height: 7px;
+    }
+
+    .profile-rotation-wrapper,
+    .profile-terminal {
+        width: 280px;
+        height: 330px;
+    }
+
+    .profile-terminal-header {
+        height: 24px;
+        padding: 0 10px;
+        font-size: 8px;
+    }
+
+
+    .profile-terminal-content {
+        gap: 35px;
+        padding: 35px 12px 28px;
+    }
+
+    .profile-container {
+        width: min(150px, calc(100vw - 80px));
+        height:150px;
+   
+    }
+   
+
+    /* SOCIAL BUTTONS */
+
+    .social-buttons {
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    .social-btn {
+        width: 36px;
+        height: 36px;
+    }
+    .social-btn img {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+    background-color:transparent;
+}
+.command-hint {
+      
+    font-size: 10px;
+    text-align: center;
+}
+
+
+
+
+
+    /* NAVIGATION */
+    .nav-header{
+        height:35px;
+    }
+    .nav-toggle {
+        top: 14px;
+        left: 14px;
+        width: 40px;
+        height: 35px;
+    }
+    .nav-toggle span{
+      
+        height: 1px;
+    }
+    
+    .nav-window{
+        height:325px;
+     
+    }
+
+    .portfolio-navigation {
+        height: min(380px, 70vh);
+    }
+
+    /* COMMAND STRIP */
+
+    .command-strip {
+        padding: 0 12px;
+        width:100%;
+        gap: 8px;
+    }
+
+    .command-prefix {
+        font-size: 18px;
+    }
+
+    .command-input {
+        font-size: 16px;
+    }
+
+    .custom-cursor {
+        width: 9px;
+        height: 17px;
+     
+    }
+
+    /* LOADER */
+    
+    .loader-screen {
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+    .loader-content {
+        font-size: clamp(14px, 4vw, 20px);
+        gap: 8px;
+        padding: 0 12px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+    html,
+    body {
+        overflow-x: clip;
+    }
+}
+
+body {
+    padding-bottom: 60px;
+}
+/*button control*/
+/* =========================================
+   TERMINAL OUTPUT
+========================================= */
+
+.terminal-output {
+    width: min(600px, calc(100vw - 32px));
+    margin: 18px auto 30px;
+    color: #00E5FF;
+    font-family: Consolas, monospace;
+    box-sizing: border-box;
+}
+
+.terminal-output-entry {
+    margin-bottom: 25px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   BUTTON ACTION LOADER
+========================================= */
+
+.action-loader-dots {
+    position: relative;
+    width: 30px;
+    height: 30px;
+
+    animation: orbitDots 1.2s linear infinite;
+}
+
+.action-loader-dots span {
+    position: absolute;
+
+    width: 5px;
+    height: 5px;
+
+    background: #00E5FF;
+    border-radius: 50%;
+
+    box-shadow: 0 0 8px #00E5FF;
+}
+
+/* SIX DOT POSITIONS */
+
+.action-loader-dots span:nth-child(1) {
+    top: 0;
+    left: 12px;
+}
+
+.action-loader-dots span:nth-child(2) {
+    top: 5px;
+    right: 2px;
+}
+
+.action-loader-dots span:nth-child(3) {
+    bottom: 5px;
+    right: 2px;
+}
+
+.action-loader-dots span:nth-child(4) {
+    bottom: 0;
+    left: 12px;
+}
+
+.action-loader-dots span:nth-child(5) {
+    bottom: 5px;
+    left: 2px;
+}
+
+.action-loader-dots span:nth-child(6) {
+    top: 5px;
+    left: 2px;
+}
+
+@keyframes orbitDots {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* ACTION LOADER POSITION AND VISIBILITY */
+
+.action-loader {
+    position: fixed;
+    bottom: 48px;
+    left: 20px;
+
+    display: none;
+    align-items: center;
+    gap: 12px;
+
+    z-index: 9999;
+    pointer-events: none;
+}
+
+/* SHOW LOADER WHEN ABOUT IS CLICKED */
+
+.action-loader.active {
+    display: flex;
+}
+
+/* RUNNING ABOUT TEXT */
+
+.action-loader-text {
+    color: #00E5FF;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE POSITIONING */
+
+@media (max-width: 600px) {
+
+    .action-loader {
+        left: 12px;
+        bottom: 46px;
+    }
+
+    .action-loader-text {
+        font-size: 11px;
+    }
+
+}

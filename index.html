@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./stylesheet.css">
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="ai-assistant.css">
+    <link rel="stylesheet" href="terminal-output-stylesheet.css">
+    <script src="ai-assistant.js" defer></script>
+    <link rel="stylesheet" href="hack-animation.css">
+    <script src="hack-animation.js" defer></script>
+    <link rel="stylesheet" href="reboot-animation.css">
+    <script src="reboot-animation.js" defer></script>
+</head>
+
+<body class="mainbody">
+
+    <div class="loader-screen">
+    <div class="loader-content">
+        <span>INITIALIZING SYSTEM...</span>
+        <div class="loader-circle"></div>
+    </div>
+</div>
+
+    <div class="intro">
+
+<canvas
+id="nameCanvas"
+class="myname"
+width="1000"
+height="150"
+aria-label="ANUJ SHINDE"
+>ANUJ SHINDE</canvas>
+
+        <div class="roles">
+            <span>FULL STACK DEVELOPER</span>
+            <span>COMMUNITY BUILDER</span>
+            <span>AI ENTHUSIAST AND TECH EXPLORER</span>
+        </div>
+
+        
+
+    </div>
+
+ 
+<!-- PORTFOLIO NAVIGATION -->
+
+<div class="portfolio-navigation" id="portfolioNavigation">
+
+   
+
+    <!-- TERMINAL WINDOW -->
+    <div class="nav-window" id="navWindow">
+
+        <div class="nav-header">
+
+            <div class="nav-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <span class="nav-title">ANUJ'S PORTFOLIO</span>
+
+            <button id="navClose" aria-label="Close navigation">
+            &times;
+            </button>
+
+        </div>
+
+        <div class="nav-content">
+
+            <button class="nav-link">ABOUT</button>
+            <button class="nav-link">RESUME</button>
+            <button class="nav-link">PROJECTS</button>
+            <button class="nav-link">SKILLS</button>
+            <button class="nav-link">EXPERIENCE</button>
+
+        </div>
+
+    </div>
+
+</div>
+ <!-- MINIMIZED MENU BUTTON -->
+    <button class="nav-toggle" id="navToggle" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+
+
+<!--new section profile window-->
+
+
+<div class="profile-section">
+ 
+ <div class="profile-rotation-wrapper">
+    <!-- PROFILE TERMINAL WINDOW -->
+    <div class="profile-terminal" id="profileTerminal">
+
+        <!-- TERMINAL HEADER -->
+        <div class="profile-terminal-header">
+
+            <div class="profile-terminal-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <span class="profile-terminal-title">DISPLAYING PROFILE...</span>
+
+        </div>
+
+        <!-- EXISTING PROFILE CONTENT -->
+        <div class="profile-terminal-content">
+
+            <div class="profile-container">
+
+                <div class="profileimg">
+
+                    <div class="profile-flipper">
+
+                        <div class="profile-front">
+                            <img src="resources/images/profileimg.png" alt="Profile image">
+                        </div>
+
+                        <div class="profile-back">
+                            <img src="resources/images/profileimg2.png" alt="Second profile image">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="social-buttons">
+
+                <a href="https://leetcode.com/u/heresanuj/" target="_blank" class="social-btn leetcode">
+                    <img src="resources/images/leetcodelogo.png" alt="LeetCode">
+                </a>
+
+                <a href="https://www.linkedin.com/in/heresanuj/" target="_blank" class="social-btn">
+                    <img src="resources/images/linkedinlogo.png" alt="LinkedIn">
+                </a>
+
+                <a href="https://github.com/heresanuj/" target="_blank" class="social-btn github">
+                    <img src="resources/images/githublogo.png" alt="GitHub">
+                </a>
+
+                <a href="https://www.instagram.com/heresanuj/" target="_blank" class="social-btn instagram">
+                    <img src="resources/images/instalogo.png" alt="Instagram">
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<!--Notes regarding terminal-->
+
+<div class="command-hint">
+    Type help for everything.
+    <span class="command-key">Tab</span> for shortcuts,
+    <span class="command-key">Ctrl + ↑</span> to see history,
+    <span class="command-key">Ctrl + L</span> to clear.
+</div>
+
+
+<div id="terminalOutput" class="terminal-output"></div>
+
+
+
+
+
+
+
+
+<!-- Floating AI Assistant -->
+<div class="ai-assistant">
+
+    <button class="ai-button" id="aiButton" aria-label="Open AI Assistant">
+        <img src="resources/images/chatbotimg.png" alt="AI Assistant">
+        <span class="ai-tooltip"> ANUJ'S AI ASSISTANT</span>
+    </button>
+
+    <div class="ai-chat-window" id="aiChat">
+        <div class="ai-chat-header">
+            <div class="ai-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <span>ANUJ'S AI ASSISTANT</span>
+
+            <button id="aiClose" aria-label="Close chat">&times;</button>
+        </div>
+
+        <div class="ai-chat-content">
+            <p>SYSTEM ONLINE</p>
+            <p>Hello! How can I help you explore this portfolio?</p>
+        </div>
+
+        <!-- MESSAGE INPUT STRIP -->
+<div class="ai-input-strip">
+
+    <input
+        type="text"
+        id="aiMessage"
+        placeholder="Type your message..."
+        autocomplete="off"
+    >
+
+    <button id="aiSend">ASK</button>
+
+</div>
+
+
+
+
+    </div>
+
+</div>
+
+<!-- BUTTON ACTION ANIMATION -->
+<div class="action-loader" id="actionLoader">
+
+    <div class="action-loader-dots">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    </div>
+
+    <span class="action-loader-text">RUNNING ABOUT...</span>
+
+</div>
+
+
+    
+<!--command strip-->
+
+<div class="command-strip">
+
+    <span class="command-prefix">&gt;</span>
+
+    <div class="command-input-wrapper">
+
+        <input
+            type="text"
+            id="commandInput"
+            class="command-input"
+            autocomplete="off"
+            spellcheck="false"
+        >
+
+        <span class="custom-cursor"></span>
+
+    </div>
+
+</div>
+
+
+<!-- CYBERSECURITY BREACH ANIMATION -->
+
+<div class="hack-screen" id="hackScreen" aria-hidden="true">
+
+    <div class="hack-grid"></div>
+    <div class="hack-scanline"></div>
+
+    <div class="hack-header">
+        <span>ANUJ'S SECURITY SYSTEM</span>
+        <span id="hackStatus">SYSTEM COMPROMISED</span>
+    </div>
+
+    <div class="hack-content">
+
+        <div class="hack-warning">! SECURITY ALERT !</div>
+
+        <h1>BREACH DETECTED</h1>
+
+        <p id="hackMessage">UNAUTHORIZED ACCESS DETECTED</p>
+
+        <div class="hack-progress">
+            <div id="hackProgressBar"></div>
+        </div>
+
+        <div class="hack-percentage" id="hackPercentage">0%</div>
+
+        <div class="hack-logs" id="hackLogs">
+            <p>> Initializing security scan...</p>
+            <p>> Establishing encrypted connection...</p>
+        </div>
+
+        <div class="hack-footer">
+            CYBERSECURITY SIMULATION // SYSTEM MONITOR
+        </div>
+
+    </div>
+
+</div>
+
+<!-- SYSTEM REBOOT ANIMATION -->
+
+<div class="reboot-screen" id="rebootScreen" aria-hidden="true">
+
+    <div class="reboot-scanline"></div>
+
+    <div class="reboot-header">
+        <span>ANUJ'S SYSTEM CONTROL</span>
+        <span>REBOOT SEQUENCE</span>
+    </div>
+
+    <!-- SHUTDOWN -->
+
+    <div class="reboot-stage reboot-shutdown">
+
+        <div class="reboot-icon">SYSTEM SHUTDOWN</div>
+
+        <h1>POWERING DOWN...</h1>
+
+        <p>Saving interface state...</p>
+        <p>Closing visual processes...</p>
+
+        <div class="reboot-line"></div>
+
+    </div>
+
+    <!-- POWER OFF -->
+
+    <div class="reboot-stage reboot-offline">
+
+        <h1>SYSTEM OFFLINE</h1>
+
+        <p>POWER STATE : STANDBY</p>
+
+        <div class="reboot-power-symbol">⏻</div>
+
+    </div>
+
+    <!-- BIOS -->
+
+    <div class="reboot-stage reboot-bios">
+
+        <h1>BIOS INITIALIZATION</h1>
+
+        <div class="reboot-diagnostics">
+
+            <p>MEMORY CHECK ............... OK</p>
+            <p>PROCESSOR STATUS ........... OK</p>
+            <p>SYSTEM COMPONENTS .......... OK</p>
+            <p>INTERFACE MODULE ........... READY</p>
+            <p>SECURITY PROTOCOL .......... ACTIVE</p>
+
+        </div>
+
+        <div class="reboot-progress">
+            <div class="reboot-progress-bar"></div>
+        </div>
+
+        <p class="reboot-loading">INITIALIZING SYSTEM...</p>
+
+    </div>
+
+    <!-- SYSTEM ONLINE -->
+
+    <div class="reboot-stage reboot-online">
+
+        <div class="reboot-online-symbol">✓</div>
+
+        <h1>SYSTEM ONLINE</h1>
+
+        <p>ALL SYSTEMS OPERATIONAL</p>
+
+        <h2>WELCOME BACK.</h2>
+
+    </div>
+
+    <div class="reboot-footer">
+        SYSTEM REBOOT SIMULATION // ANUJ'S PORTFOLIO
+    </div>
+
+</div>
+
+
+
+
+
+</body>
+</html>
